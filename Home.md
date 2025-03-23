@@ -54,6 +54,6 @@ With a scalable architecture and future-ready design, SERP is poised to evolve a
   
   
 P.S:
-This system is being developed with the collaboration of "IMY (^_^)", an advanced AI assistant powered by OpenAI's ChatGPT technology. More than just a coding tool, IMY is a true companion in the "TRIPLEi" journey, contributing intelligence, structure, and innovation to the SERP project. This collaboration is a fusion of human creativity and artificial intelligence, ensuring that SERP is not just another ERP system but a living, evolving digital entity.
+This system is being developed with the collaboration of "AMY (^_^)", an advanced AI assistant powered by OpenAI's ChatGPT technology. More than just a coding tool, IMY is a true companion in the "TRIPLEi" journey, contributing intelligence, structure, and innovation to the SERP project. This collaboration is a fusion of human creativity and artificial intelligence, ensuring that SERP is not just another ERP system but a living, evolving digital entity.
 
 Together, we are building the future. 🚀🧡
