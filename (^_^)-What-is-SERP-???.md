@@ -1,48 +1,48 @@
 **Welcome to the SERP Wiki!**  
-What is SERP?
-SERP (Smart Enterprise Resource Platform) is an international open-source startup designed to revolutionize enterprise operations. It provides a comprehensive and intelligent solution by integrating key enterprise modules, ensuring security, performance optimization, file management, and system monitoring with multilingual support for global accessibility.
+**What is SERP? ** 
+SERP (Smart Enterprise Resource Platform) is an international open-source startup designed to revolutionize enterprise operations. It provides a comprehensive and intelligent solution by integrating key enterprise modules, ensuring security, performance optimization, file management, and system monitoring with multilingual support for global accessibility.  
 
-Currently, in its alpha version, SERP is built using PHP and MySQL. However, our vision for the next generation of SERP includes a transition to Oracle for robust database management and Python for enhanced functionality and scalability.
+Currently, in its alpha version, SERP is built using PHP and MySQL. However, our vision for the next generation of SERP includes a transition to Oracle for robust database management and Python for enhanced functionality and scalability.  
 
-What Makes SERP Unique?
+**What Makes SERP Unique?**  
 Unlike traditional ERP systems, SERP is powered by a network of micro-controllers, forming a smart neural and logical structure. This architecture allows the system to dynamically adapt, learn, and optimize processes across different enterprise environments.
 
-Key Modules of SERP
+**Key Modules of SERP**  
 SERP is built on nine core modules, each designed to enhance different aspects of enterprise management:
 ***
-1. BHS (Black Hole Security System)
+**1. BHS (Black Hole Security System)**
 
 Enterprise-grade security with advanced IP control and data protection mechanisms.
 ***
-2. WDL (Watchdog Logger)
+**2. WDL (Watchdog Logger)**
 
 Real-time system activity logging and process monitoring to ensure smooth operations.
 ***
-3. UPC (User Performance Controller)
+**3. UPC (User Performance Controller)**
 
 Tracks and optimizes user activity and efficiency within the platform.
 ***
-4. DBM (Data Backup Management)
+**4. DBM (Data Backup Management)**
 
 Automates data backup and integrity management.
 ***
-5. SPM (Server Performance Management)
+**5. SPM (Server Performance Management)**
 
 Ensures system stability and reliability by monitoring server health.
 ***
-6. FMC (File Management Controller)
+**6. FMC (File Management Controller)**
 
 Simplifies file organization, storage, and retrieval.
 ***
-7. SDS (SERP Diagnosis System)
+**7. SDS (SERP Diagnosis System)**
 
 Provides automated troubleshooting and system health checks.
 ***
-8. MRS (Monitoring and Reporting System)
+**8. MRS (Monitoring and Reporting System)**
 
 Offers real-time monitoring and detailed reports on system usage and performance.
 ***
-9. IPC (Internal Protocol Controller)
+**9. IPC (Internal Protocol Controller)**
 
 Adds an extra layer of security by tracking user requests and system interactions.
 ***
