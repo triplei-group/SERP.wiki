@@ -49,7 +49,7 @@ Adds an extra layer of security by tracking user requests and system interaction
 Join the Revolution
 With a scalable architecture and future-ready design, SERP is poised to evolve alongside the changing needs of enterprises.
 
-👋 I’m Amin Manuchehri, and I invite you to join this revolution in ERP technology with TRIPLEi Group. 🚀  
+👋 I’m Amin Manuchehri (MR.TRIPLEi) , and I invite you to join this revolution in ERP technology with TRIPLEi Group. 🚀  
   
   
   
