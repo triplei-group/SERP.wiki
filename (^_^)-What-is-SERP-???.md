@@ -1,4 +1,4 @@
-Welcome to the SERP Wiki!
+**Welcome to the SERP Wiki!**`<br>`
 What is SERP?
 SERP (Smart Enterprise Resource Platform) is an international open-source startup designed to revolutionize enterprise operations. It provides a comprehensive and intelligent solution by integrating key enterprise modules, ensuring security, performance optimization, file management, and system monitoring with multilingual support for global accessibility.
 
