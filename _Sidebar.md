@@ -5,7 +5,7 @@
 # 🧠 Core Modules
 - [BHS: Security & IP Control](../Modules/BHS.md)
 - [WDL: Watchdog Logger](../Modules/WDL.md)
-- [UPC: User Performance Controller](../Modules/UPC.md)
+- [UPC: User Performance Controller](https://github.com/triplei-group/SERP/wiki/UPC)
 - [DBM: Data Backup Management](../Modules/DBM.md)
 - [SPM: Server Performance Management](../Modules/SPM.md)
 - [FMC: File Management Controller](../Modules/FMC.md)
