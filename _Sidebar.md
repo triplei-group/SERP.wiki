@@ -1,5 +1,5 @@
 # 🏠 Home
-- [🎯Introduction to SERP](https://github.com/triplei-group/SERP/wiki)
+- [🎯 Introduction to SERP](https://github.com/triplei-group/SERP/wiki)
 
 # 🧠 Core Modules
 - [BHS: Security & IP Control](https://github.com/triplei-group/SERP/wiki/BHS:-Security-&-IP-Control)
