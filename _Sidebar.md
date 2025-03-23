@@ -23,6 +23,13 @@
 - [Module Configurations](../Docs/Module_Config.md)
 - [Module Interactions](../Docs/Module_Interactions.md)
 
+# 🔬 R&D (Research & Development)
+- [Research Topics](../R&D/Research_Topics.md)
+- [Innovation & Future Plans](../R&D/Innovation_Future_Plans.md)
+- [Data Analysis & AI](../R&D/Data_Analysis_AI.md)
+- [Market & User Research](../R&D/Market_User_Research.md)
+- [Testing & QA](../R&D/Testing_QA.md)
+
 # 🚀 Developer Guide
 - [APIs and Web Services](../Developer/APIs.md)
 - [Git Processes & Version Control](../Developer/Git_Process.md)
