@@ -1,6 +1,5 @@
 # 🏠 Home
-- [Introduction to SERP](../Home/Introduction.md)
-- [Vision and Goals](../Home/Vision.md)
+- [Introduction to SERP](https://github.com/triplei-group/SERP/wiki)
 
 # 🧠 Core Modules
 - [BHS: Security & IP Control](../Modules/BHS.md)
