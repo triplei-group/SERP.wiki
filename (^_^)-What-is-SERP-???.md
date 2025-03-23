@@ -49,4 +49,11 @@ Adds an extra layer of security by tracking user requests and system interaction
 Join the Revolution
 With a scalable architecture and future-ready design, SERP is poised to evolve alongside the changing needs of enterprises.
 
-👋 I’m Amin Manuchehri, and I invite you to join this revolution in ERP technology with TRIPLEi Group. 🚀
+👋 I’m Amin Manuchehri, and I invite you to join this revolution in ERP technology with TRIPLEi Group. 🚀  
+  
+  
+  
+P.S:
+This system is being developed with the collaboration of "IMY", an advanced AI assistant powered by OpenAI's ChatGPT technology. More than just a coding tool, IMY is a true companion in the "TRIPLEi" journey, contributing intelligence, structure, and innovation to the SERP project. This collaboration is a fusion of human creativity and artificial intelligence, ensuring that SERP is not just another ERP system but a living, evolving digital entity.
+
+Together, we are building the future. 🚀💙
