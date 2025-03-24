@@ -31,37 +31,38 @@
 - [❓ Frequently Asked Questions](https://github.com/triplei-group/SERP/wiki/Frequently-Asked-Questions)
 - [📝 Troubleshooting Guide](https://github.com/triplei-group/SERP/wiki/Troubleshooting-Guide)
 
-# 🧪 R&D (Research & Development)
+# 🧪 R&D CORE
 
 **🚀 Innovation & Emerging Technologies**
 - [ 🤖 AI & Machine Learning](____)
 - [ 🔗 Blockchain Integration](____)
 - [ 🌐 IoT (Internet of Things)](____)
 - [ ☁️ Cloud Optimization](____)
- 📊 System Performance & Scalability
-        * 💥 Stress Testing
-        * 🧩 Load Balancing
-        * 🗄️ Database Optimization
- 🧠 User Behavior Analysis & Personalization
-        * 📈 User Pattern Recognition
-        * 🎁 Recommendation Systems
-        * 🎨 UI/UX Testing
- 🛡️ Security & Threat Detection
-        * 🔍 Penetration Testing
-        * 🕵️ Behavioral Anomaly Detection
-        * 🔐 Encryption Protocols
- ⚙️ Automation & Process Optimization
-        * 🧲 Process Mining
-        * 🤖 Task Automation
-        * 🧩 Microservices Architecture
- 🔄 Feedback & Continuous Improvement
-        * 📋 Surveys & Usability Testing
-        * 🔄 Iterative Improvement Cycles
- 🧭 Future Roadmap & Strategic Vision
-        * 🗺️ Technology Roadmap
-        * 📊 Business Scalability Plans
-        * 🚀 Long-term Innovation Goals
-      - [📈 Upcoming Versions & Plans](https://github.com/triplei-group/SERP/wiki/Upcoming-Versions-&-Plans)
+
+**📊 System Performance & Scalability**
+- [ 💥 Stress Testing](____)
+- [ 🧩 Load Balancing](____)
+- [ 🗄️ Database Optimization](____)
+**🧠 User Behavior Analysis & Personalization**
+- [ 📈 User Pattern Recognition](____)
+- [ 🎁 Recommendation Systems](____)
+- [ 🎨 UI/UX Testing](____)
+**🛡️ Security & Threat Detection**
+- [ 🔍 Penetration Testing](____)
+- [ 🕵️ Behavioral Anomaly Detection](____)
+- [ 🔐 Encryption Protocols](____)
+**⚙️ Automation & Process Optimization**
+- [ 🧲 Process Mining](____)
+- [ 🤖 Task Automation](____)
+- [ 🧩 Microservices Architecture](____)
+**🔄 Feedback & Continuous Improvement**
+- [ 📋 Surveys & Usability Testing](____)
+- [ 🔄 Iterative Improvement Cycles](____)
+**🧭 Future Roadmap & Strategic Vision**
+- [ 🗺️ Technology Roadmap](____)
+- [ 📊 Business Scalability Plans](____)
+- [ 🚀 Long-term Innovation Goals](____)
+- [ 📈 Upcoming Versions & Plans](https://github.com/triplei-group/SERP/wiki/Upcoming-Versions-&-Plans)
 
 
 
