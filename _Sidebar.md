@@ -34,9 +34,9 @@
 # 🧪 R&D CORE
 
   > **🚀 Innovation & Emerging Technologies**
-- [ 🤖 AI & Machine Learning](____)
-- [ 🔗 Blockchain Integration](____)
-- [ 🌐 IoT (Internet of Things)](____)
+- [ 🤖 AI & Machine Learning](https://github.com/triplei-group/SERP/wiki/AI-&-Machine-Learning)
+- [ 🔗 Blockchain Integration](https://github.com/triplei-group/SERP/wiki/Blockchain-Integration)
+- [ 🌐 IoT (Internet of Things)](https://github.com/triplei-group/SERP/wiki/IoT-(Internet-of-Things))
 - [ ☁️ Cloud Optimization](____)
 
   > **📊 System Performance & Scalability**
