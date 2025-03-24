@@ -1,5 +1,5 @@
 **User Pattern Recognition**  
-**SPM: Server Performance Management**  
+ 
 # Work in Progress 🚀  
 This page is currently under construction as part of our ongoing efforts to document and refine the SERP system.  
 We are in the process of gathering data, structuring modules, and finalizing core functionalities to ensure a comprehensive and scalable platform.  
