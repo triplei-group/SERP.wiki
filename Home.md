@@ -1,5 +1,5 @@
 **Welcome to the SERP Wiki!**  
-**What is SERP?**  
+**🎯 What is SERP?**  
 SERP (Smart Enterprise Resource Platform) is an international open-source startup designed to revolutionize enterprise operations. It provides a comprehensive and intelligent solution by integrating key enterprise modules, ensuring security, performance optimization, file management, and system monitoring with multilingual support for global accessibility.  
 
 Currently, in its alpha version, SERP is built using PHP and MySQL. However, our vision for the next generation of SERP includes a transition to Oracle for robust database management and Python for enhanced functionality and scalability.  
