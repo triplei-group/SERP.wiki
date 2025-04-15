@@ -1,6 +1,6 @@
 # 🏠 Home
-- [🎯 Introduction to SERP](https://github.com/triplei-group/SERP/wiki)
-- [✨ Introduction to SENSE](https://github.com/triplei-group/SERP/wiki/Introduction-to-SENSE)
+- [🎯 Introduction to SERP](https://github.com/triplei-group/SERP/wiki)✔️
+- [✨ Introduction to SENSE](https://github.com/triplei-group/SERP/wiki/Introduction-to-SENSE)✔️
 
 # 🧠 Core Modules
 - [🔒 BHS: Security & IP Control](https://github.com/triplei-group/SERP/wiki/BHS:-Security-&-IP-Control)
