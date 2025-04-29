@@ -110,7 +110,7 @@ SERP proposes a radical departure: a fully dynamic, JSON-driven approach to CRUD
 
 ---
 
-**What is Dynamic CRUDA?**
+# **What is Dynamic CRUDA?**
 
 Dynamic CRUDA is an automatic, format-agnostic method to perform database operations based solely on structured JSON input. Instead of manually coding queries for each action, the system intelligently maps incoming JSON data to database operations.
 
