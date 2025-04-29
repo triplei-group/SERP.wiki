@@ -17,7 +17,7 @@
 - [📂 Directories & Core Files](https://github.com/triplei-group/SERP/wiki/Directories-&-Core-Files)⏳
 - [📝 HTML Forms & Templates](https://github.com/triplei-group/SERP/wiki/HTML-Forms-&-Templates)⏳
 - [⚡ AJAX and Asynchronous Requests](https://github.com/triplei-group/SERP/wiki/AJAX-and-Asynchronous-Requests)⏳
-- [🗄️ Database & Queries](https://github.com/triplei-group/SERP/wiki/Database-&-Queries)⏳
+- [🗄️ Database & Queries](https://github.com/triplei-group/SERP/wiki/Database-&-Queries)✔️
 
 # 📝 Technical Docs
 - [🛠️  Initial Setup](https://github.com/triplei-group/SERP/wiki/Initial-Setup)⏳
