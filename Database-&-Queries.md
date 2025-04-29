@@ -1,4 +1,4 @@
-**Database & Queries in SERP Architecture**
+**🗄️Database & Queries in SERP Architecture**
 
 ---
 
