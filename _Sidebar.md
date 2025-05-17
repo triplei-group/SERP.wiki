@@ -3,7 +3,7 @@
 - [✨ Introduction to SENSE](https://github.com/triplei-group/SERP/wiki/Introduction-to-SENSE)✔️
 
 # 🧠 Core Modules
-- [🔒 BHS: Security & IP Control](https://github.com/triplei-group/SERP/wiki/BHS:-Security-&-IP-Control)⏳
+- [🔒 BHS: Security & IP Control](https://github.com/triplei-group/SERP/wiki/BHS:-Security-&-IP-Control)✔️
 - [📡 WDL: Watchdog Logger](https://github.com/triplei-group/SERP/wiki/WDL:-Watchdog-Logger)⏳
 - [📊 UPC: User Performance Controller](https://github.com/triplei-group/SERP/wiki/UPC:-User-Performance-Controller)⏳
 - [💾 DBM: Data Backup Management](https://github.com/triplei-group/SERP/wiki/DBM:-Data-Backup-Management)⏳
