@@ -17,28 +17,28 @@ For consistency across all SERP modules, which are being developed by programmer
 
 This ensures that logs from various submodules—regardless of their language, region, or developer—remain interoperable and accurately traceable.
 
-Usage Guidelines
-If the module works with Gregorian dates:
+**Usage Guidelines **
+### If the module works with Gregorian dates:
 
 Simply convert the Gregorian date and time (with specified timezone) to a UNIX timestamp.
 
 For display, reverse the process using the same timezone.
 
-If the module uses Jalali (Shamsi) dates:
+### If the module uses Jalali (Shamsi) dates:
 
-First convert the Jalali date to Gregorian using the open-source library by Sallar Kaboli.
+First convert the Jalali date to Gregorian using the [ jDateTime library by Sallar Kaboli](https://github.com/sallar/jDateTime)
 
 Then convert the Gregorian date to a UNIX timestamp.
 
-For display, reverse: UNIX → Gregorian → Jalali.
+### For display, reverse: UNIX → Gregorian → Jalali.
 
 The jDateTime library supports high-precision Jalali-Gregorian conversions and can be directly embedded into your PHP-based modules.
 
-Utility Functions
+**Utility Functions**
 To simplify integration, here are two reusable helper methods for modules working with Persian (Jalali) dates:
 
-Convert Jalali date + time to UNIX timestamp
+* Convert Jalali date + time to UNIX timestamp
 
-Convert UNIX timestamp to Jalali date (localized)
+* Convert UNIX timestamp to Jalali date (localized)
 
 These can be used across SERP-compatible modules to ensure accurate and standardized logging.
