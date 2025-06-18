@@ -17,7 +17,7 @@ For consistency across all SERP modules, which are being developed by programmer
 
 This ensures that logs from various submodules—regardless of their language, region, or developer—remain interoperable and accurately traceable.
 
-**Usage Guidelines **
+**Usage Guidelines**
 ### If the module works with Gregorian dates:
 
 Simply convert the Gregorian date and time (with specified timezone) to a UNIX timestamp.
