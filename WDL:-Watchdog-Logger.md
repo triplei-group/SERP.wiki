@@ -2,7 +2,7 @@
  **Purpose**
 WDL (Watchdog Logger) is a core module in the SERP platform responsible for registering, analyzing, and tracking both system-level and user-generated events.
 
-<span style="color:#FF5733;">Responsibilities<span>
+<span style="color:#FF5733;">Responsibilities</span>
 Log system events (e.g., errors, service restarts)
 
 Log user interactions (e.g., login, config changes)
